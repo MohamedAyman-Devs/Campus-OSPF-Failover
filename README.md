@@ -1,5 +1,7 @@
 # Can the campus survive a link failure?
 
+[Open the Cisco Packet Tracer lab](packet-tracer/) · [Download the .pkt file](packet-tracer/Campus-OSPF.pkt?raw=true) · [Router configurations](packet-tracer/configs/)
+
 Five of six single-link outages preserve connectivity. Both core routers share one exit, so a failure between Edge and ISP disconnects the entire campus.
 
 ```mermaid
